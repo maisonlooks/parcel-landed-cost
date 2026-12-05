@@ -1,0 +1,28 @@
+{
+  "name": "parcel-landed-cost",
+  "version": "1.0.0",
+  "description": "Zero-dependency library and CLI for international parcel volumetric weight, FX markup landed-cost math, and Weidian/Taobao/1688 URL normalization.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "parcel-landed-cost": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "volumetric-weight",
+    "landed-cost",
+    "shipping-calculator",
+    "fx-markup",
+    "url-normalizer",
+    "cross-border-ecommerce"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
