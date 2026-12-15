@@ -4,25 +4,54 @@
   "description": "Zero-dependency library and CLI for international parcel volumetric weight, FX markup landed-cost math, and Weidian/Taobao/1688 URL normalization.",
   "type": "module",
   "main": "./src/index.js",
+  "types": "./src/index.d.ts",
   "exports": {
-    ".": "./src/index.js"
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
   },
   "bin": {
     "parcel-landed-cost": "./bin/cli.js"
   },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test test/*.test.js"
   },
+  "homepage": "https://maisonlooks.com/en/spreadsheet",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maisonlooks/parcel-landed-cost.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maisonlooks/parcel-landed-cost/issues"
+  },
+  "author": {
+    "name": "MaisonLooks",
+    "email": "support@maisonlooks.com",
+    "url": "https://maisonlooks.com/en"
+  },
   "keywords": [
     "volumetric-weight",
+    "chargeable-weight",
     "landed-cost",
     "shipping-calculator",
     "fx-markup",
+    "buying-agent",
     "url-normalizer",
-    "cross-border-ecommerce"
+    "cross-border-ecommerce",
+    "parcel-shipping"
   ],
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
